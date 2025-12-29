@@ -1,4 +1,4 @@
-package com.xworkz.bloodapp.constant;
+package com.xworkz.jobapp.constant;
 
 public enum DBConstant {
 

@@ -1,8 +1,8 @@
-package com.xworkz.bloodapp.configuration;
+package com.xworkz.jobapp.config;
 
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
 
-public class BloodWebInit extends AbstractAnnotationConfigDispatcherServletInitializer {
+public class JobPortalWebInit extends AbstractAnnotationConfigDispatcherServletInitializer {
     @Override
     protected Class<?>[] getRootConfigClasses() {
         return new Class[0];
@@ -10,7 +10,7 @@ public class BloodWebInit extends AbstractAnnotationConfigDispatcherServletIniti
 
     @Override
     protected Class<?>[] getServletConfigClasses() {
-        return new Class[]{BloodConfiguration.class};
+        return new Class[]{JobPortalConfiguration.class};
     }
 
     @Override

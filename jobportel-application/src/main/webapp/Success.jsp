@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Success</title>
+</head>
+<body>
+<h1 style="color:green; text-align:center;">
+      Registered Successfully
+</h1>
+</body>
+</html>
